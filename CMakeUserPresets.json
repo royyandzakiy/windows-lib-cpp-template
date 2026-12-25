@@ -1,0 +1,12 @@
+{
+	"version": 4,
+	"configurePresets": [
+		{
+			"name": "default",
+			"inherits": "windows-base",
+			"environment": {
+				"VCPKG_ROOT": "C:/vcpkg"
+			}
+		}
+	]
+}
